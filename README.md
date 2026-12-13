@@ -394,7 +394,7 @@ Read this list on lyszt.net in your language.
 - [First u32BR prototypes](https://dcc.ufmg.br/primeiros-prototipos-de-microcontrolador-brasileiro-chegam-ao-dcc-ufmg-e-avancam-projeto-de-tecnologia-nacional/) - UFMG report on the first fabricated BlueMacaw chips, in Portuguese.
 - [Desenvolvimento de Software para o u32BR](https://www.youtube.com/watch?v=_qHZDYHu4hA) - Talk by Fernando Pereira of the UFMG Compilers Lab on the u32BR software development kit, in Portuguese.
 - [NoX](https://github.com/aignacio/nox) - Compact open source RISC-V processor for multi-processor systems-on-chip, from Brazilian researchers.
-- [Insper-RISC-V](https://github.com/insper-riscv/Insper-RISC-V) - 32-bit RISC-V system on chip in VHDL from Insper, with a five-stage RV32IM core and platforms for simulation and Cyclone FPGA boards.
+- [Insper-RISC-V](https://github.com/insper-riscv/Insper-RISC-V) - Modular 32-bit RISC-V system on chip in VHDL from Insper, with a configurable RV32I or RV32E core and platforms for simulation and Cyclone FPGA boards.
 - [CI Inovador](https://ciinovador.softex.br/) - Brazilian national program that trains chip designers through residencies in microelectronics.
 - [Brazil and Europe RISC-V HPC project](https://www.eldorado.org.br/en/noticia/brazil-and-europe-sign-innovative-project-whit-risc-v-technology-for-hpc/) - Instituto Eldorado announcement of a joint project on RISC-V for high-performance computing.
 - [Soccer, chips, RISC-V and Brazil](https://riscv.org/blog/soccer-chips-risc-v-and-brazil/) - RISC-V International article on the RISC-V community in Brazil.

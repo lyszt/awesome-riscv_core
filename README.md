@@ -43,7 +43,6 @@ Read this list on lyszt.net in your language.
   - [Europe](#europe)
   - [India](#india)
   - [Japan](#japan)
-  - [Taiwan](#taiwan)
   - [United States](#united-states)
 - [Community](#community)
   - [Organizations](#organizations)
@@ -430,13 +429,9 @@ Read this list on lyszt.net in your language.
 
 - [RISC-V Association Japan](https://riscv.or.jp/) - Japanese RISC-V association with news and events in Japanese.
 
-### Taiwan
-
-- [Andes Technology](https://www.andestech.com/) - Taiwanese company licensing RISC-V processor cores.
-
 ### United States
 
-- [Berkeley Architecture Research](https://bar.eecs.berkeley.edu/) - UC Berkeley group where RISC-V was created, also home of Rocket Chip and BOOM.
+- [Berkeley Architecture Research](https://bar.eecs.berkeley.edu/) - UCg Berkeley group where RISC-V was created, also home of Rocket Chip and BOOM.
 
 ## Community
 
